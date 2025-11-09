@@ -1,0 +1,4 @@
+F:\development\Blockchain\voting-dapp-master>truffle console
+
+undefined
+truffle(development)> migrate -reset
